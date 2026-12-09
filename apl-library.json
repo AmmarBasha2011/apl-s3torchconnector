@@ -1,20 +1,20 @@
 {
-  "name": "s3torchconnector",
-  "package": "s3torchconnector",
-  "version": "1.0.0",
-  "title": "مكتبة s3torchconnector — مكتبة s3torchconnector للغة APL للغة APL",
-  "description": "مكتبة s3torchconnector للغة APL. كلمات عربية للغة APL تلف حزمة s3torchconnector.",
-  "entry": "s3torchconnector_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "s3torchconnector"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "s3torchconnector"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-s3torchconnector"
+ "name": "s3torchconnector",
+ "package": "s3torchconnector",
+ "version": "1.0.0",
+ "title": "مكتبة s3torchconnector للغة APL",
+ "description": "مكتبة s3torchconnector للغة APL. كلمات عربية للغة APL تلف حزمة s3torchconnector.",
+ "entry": "s3torchconnector_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "s3torchconnector"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "s3torchconnector"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-s3torchconnector"
 }
