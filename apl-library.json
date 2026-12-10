@@ -3,7 +3,7 @@
  "package": "s3torchconnector",
  "version": "1.0.0",
  "title": "مكتبة s3torchconnector للغة APL",
- "description": "مكتبة s3torchconnector للغة APL. كلمات عربية للغة APL تلف حزمة s3torchconnector.",
+ "description": "قراءة بيانات التعلّم من S3 بأسماء عربية: نقاط الحفظ والتدفّق.",
  "entry": "s3torchconnector_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
